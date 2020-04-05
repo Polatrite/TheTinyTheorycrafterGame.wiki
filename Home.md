@@ -1,9 +1,9 @@
 Welcome to the **The Tiny Theorycrafter** wiki!
 
-[[Abilities]]
+# [[Abilities]]
 
-[[Skill Point Keystones]]
+# [[Skill Point Keystones]]
 
-[[Guides]]
+# [[Guides]]
 
-[[How to backup your savefile]]
+* [[How to backup your savefile]]
