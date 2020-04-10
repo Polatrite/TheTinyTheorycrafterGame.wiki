@@ -6,8 +6,8 @@ Welcome to the **The Tiny Theorycrafter** wiki!
 
 # [[Buffs/Debuffs]]
 
-* Poison
-* Ignite
+* [[Poison]]
+* [[Ignite]]
 
 # [[Guides]]
 
