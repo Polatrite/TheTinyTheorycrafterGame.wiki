@@ -4,11 +4,11 @@ Welcome to the **The Tiny Theorycrafter** wiki!
 
 # [[Skill Point Keystones]]
 
-# [[Buffs/Debuffs]]
+# Buffs/Debuffs
 
 * [[Poison]]
 * [[Ignite]]
 
-# [[Guides]]
+# Guides
 
 * [[How to backup your savefile]]
