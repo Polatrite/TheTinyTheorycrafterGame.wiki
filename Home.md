@@ -6,4 +6,6 @@ Welcome to the **The Tiny Theorycrafter** wiki!
 
 # [[Guides]]
 
+# [[Buffs/Debuffs]]
+
 * [[How to backup your savefile]]
