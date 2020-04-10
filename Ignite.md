@@ -1,0 +1,1 @@
+Ignite is a damage-over-time debuff with the Magical and Duration tags. Ignite deals damage every 400ms and lasts for 2s, dealing 10% damage each tick.
