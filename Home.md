@@ -6,7 +6,7 @@ Your character uses abilities automatically. Each time your character attacks, i
 
 New abilities can be purchased in the assorted shops.
 
-# [[Skill Point Keystones]]
+# Skill Point Keystones
 
 * Destroyer of Worlds
 * Agility of the Creator
