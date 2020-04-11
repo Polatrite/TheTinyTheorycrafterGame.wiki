@@ -2,6 +2,17 @@ Welcome to the **The Tiny Theorycrafter** wiki!
 
 You are The Tiny Theorycrafter, and you seek to put an end to the threatening evil that is slowly encroaching on the land. Venture deep into the world, overcoming enemies in every environment. Start at level 1 on every run and try to make it as far as you can. Earn [[Quiddity]] that you can spend to upgrade your powers. Unlock points on the skill tree and allocate them to boost your abilities, as well as unlocking new abilities.
 
+# How to Progress
+
+The primary means of progressing is unlocking new skill points, and purchasing abilities and other bonuses.
+
+### Skill Points
+
+Skill Points are earned by completing zones, defeating bosses and some are available for purchase. Bosses (every 21 screens) and mini-bosses (every 7 screens) will give you new skill points, and some intermediate screens will also award a skill point. Skill Points are available in the Quiddity Shop as well, and are a good investment of spare Quiddity.
+
+### Abilities
+
+Abilities can be purchased in a variety of shops. The shop's offers will refresh periodically. The shop's current offers are based on your total Quiddity. Better offers will appear when you have more Quiddity.
 
 # [[Abilities]]
 
