@@ -1,5 +1,7 @@
 Welcome to the **The Tiny Theorycrafter** wiki!
 
+You are The Tiny Theorycrafter, and you seek to put an end to the threatening evil that is slowly encroaching on the land. Venture deep into the world, overcoming enemies in every environment. Start at level 1 on every run and try to make it as far as you can. Earn [[Quiddity]] that you can spend to upgrade your powers. Unlock points on the skill tree and allocate them to boost your abilities, as well as unlocking new abilities.
+
 
 # [[Abilities]]
 
