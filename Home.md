@@ -1,5 +1,6 @@
 Welcome to the **The Tiny Theorycrafter** wiki!
 
+
 # [[Abilities]]
 
 Your character uses abilities automatically. Each time your character attacks, it will check the abilities from top-to-bottom, and will use the first ability it has enough orbs for that is not on cooldown. You can rearrange the abilities by dragging-and-dropping them in the order you prefer.
